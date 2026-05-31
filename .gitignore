@@ -1,0 +1,56 @@
+# This public repository is a showcase. Do not commit private source code here.
+
+# Private Flutter/source project folders
+fecib/
+lib/
+test/
+android/
+ios/
+web/
+linux/
+macos/
+windows/
+
+# Flutter/Dart files that belong in the private backup
+*.dart
+pubspec.yaml
+pubspec.lock
+analysis_options.yaml
+.metadata
+.dart_tool/
+build/
+.flutter-plugins*
+
+# Private data and operational documents
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.pdf
+
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+
+# Local files
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+*.bak
+*.apk
+*.aab
+*.ipa
+node_modules/
+.DS_Store
+Thumbs.db
